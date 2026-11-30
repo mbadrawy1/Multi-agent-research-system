@@ -1,0 +1,4 @@
+# Pyrefly configuration
+python-interpreter-path = "lang-agent/Scripts/python.exe"
+search-path = [".", "src"]
+

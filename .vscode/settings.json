@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/lang-agent/Scripts/python.exe"
+}
+
